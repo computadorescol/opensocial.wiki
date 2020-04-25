@@ -7,7 +7,9 @@ en linea 57 hallamos //colors ..
 
       $default-color:         #4d4d4d !default;
 
-esta variable $default-color : es la que está en la linea 225 del capitulo " generating cambios "
+esta variable $default-color : es la que está en la linea 225 del capitulo " generar las modificaciones 
+
+a un button "
 
 cuando hacemos el cambio en esta variable del valor #4d4d4d  por otro #xxxxxx
 
