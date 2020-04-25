@@ -1,21 +1,25 @@
-cuando ya hemos instalado OpenSocial en local , ya tenemos las dependencias de gulp listas .
+ver el repo **Gulp**..y luego leer este..
+
+cuando ya hemos instalado **OpenSocial** en local , ya tenemos las dependencias de gulp listas .
 
 También tenemos los folders de molecules.
 
-es necesario dar un : npm init para que gulp coloque las carpetas de node_modules y /dist en su puesto y 
+es necesario dar un : `npm init` para que gulp coloque las carpetas de **node_modules** y **/dist** en 
 
-las cargue con el demo , que es styleguide ,
+su puesto y 
 
-Luego de instalar Gulpjs y sus dependencies procedemos a correr el  comando , en terminal, 
+las cargue con el demo , que es styleguide , https://styleguide.getopensocial.com/..
 
-    gulp default
+Luego de instalar **Gulpjs** y sus dependencies procedemos a correr el  comando , en terminal, 
+
+    `gulp default`
 
 el cual  s e encarga de las tasks ,
 
 y el output es asi  
 
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$     gulp default
-Deploy config file missing
+  Deploy config file missing
 [06:12:09] Using gulpfile ~/consultas/web/profiles/contrib/open_social/themes/socialbase/gulpfile.js
 [06:12:09] Starting 'styles'...
 [06:12:09] Starting 'styleguide'...
@@ -49,3 +53,4 @@ Deploy config file missing
 
 aqui ya vemos el server corriendo en puerto 5000.
 
+en el browser escribimos : http://localhost:5000 para ver el index.html  que es el styleguide.
