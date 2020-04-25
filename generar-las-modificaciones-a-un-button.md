@@ -47,6 +47,8 @@ me ayudo mucho el post http://css-tricks.com/gulp-for-beginners
 
 ya que explica muy bien gulp y yo habia estudiado cada carpeta con detalle. bien.
 
+source : mis notas paginas 2001 a 2008 , cuadernillo n°21
+
 
 
 
