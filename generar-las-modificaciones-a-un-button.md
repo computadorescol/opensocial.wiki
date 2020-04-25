@@ -32,7 +32,9 @@ pero ademas en http://localhost:5000/buttons.html  en el capitulo TYPES OF BUTTO
 y ahi mismo en capitulo el button DEFAULT,
 
 y en button states tambien cambió..
-tables
+
+    tables
+
 y en button sizes ..también.
 
 entonces se realizó la 'magia' de cambiar varios botones que estan en varias paginas al mismo tiempo 
