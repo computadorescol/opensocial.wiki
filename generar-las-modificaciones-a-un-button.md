@@ -32,12 +32,25 @@ pero ademas en http://localhost:5000/buttons.html  en el capitulo TYPES OF BUTTO
 y ahi mismo en capitulo el button DEFAULT,
 
 y en button states tambien cambió..
-
+tables
 y en button sizes ..también.
 
-entonces se realizó la 'magia' de cambiar varios botones que estan en varias paginas al mismo tiempo en 
+entonces se realizó la 'magia' de cambiar varios botones que estan en varias paginas al mismo tiempo 
 
-un solo segundo .   
+en un solo segundo .   
+
+esta es la prueba inicial para ver como funciona . 
+
+solo he usado una linea del file _ variables.scss del folder  /init/
+
+me ayudo mucho el post http://css-tricks.com/gulp-for-beginners 
+
+ya que explica muy bien gulp y yo habia estudiado cada carpeta con detalle. bien.
+
+
+
+
+
 
 
 
