@@ -51,6 +51,10 @@ ya que explica muy bien gulp y yo habia estudiado cada carpeta con detalle. bien
 
 source : mis notas paginas 2001 a 2008 , cuadernillo n°21
 
+tambien el post https://webdevstudios.com/2016/04/12/gulp-configuration-a-beginnners-guide
+
+
+es una guia buena. basica. explica los conceptos.
 
 
 
